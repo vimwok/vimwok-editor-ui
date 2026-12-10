@@ -1,4 +1,4 @@
-# Editor UI
+# vimwok-editor-ui
 
 Line numbers, highlight groups and floating-window styling.
 
